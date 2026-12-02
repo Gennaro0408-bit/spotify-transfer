@@ -1,0 +1,5 @@
+# dati personali: Client ID, librerie esportate e backup
+client_id.txt
+*.json
+__pycache__/
+.DS_Store
